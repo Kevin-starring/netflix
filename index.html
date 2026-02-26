@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header__inner">
+      <div class="header__logo">NETFLIX</div>
+      <nav class="header__nav">
+        <a href="#">홈</a>
+        <a href="#">시리즈</a>
+        <a href="#">영화</a>
+        <a href="#">NEW! 요즘 대세 콘텐츠</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <h1 class="hero__title" id="hero-title">Loading...</h1>
+      <p class="hero__meta" id="hero-meta"></p>
+      <div class="hero__buttons">
+        <button class="btn btn--play">&#9654; 재생</button>
+        <button class="btn btn--info">&#9432; 상세 정보</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Now Playing Section -->
+  <main class="main">
+    <section class="movie-section">
+      <h2 class="movie-section__title">현재 상영 중인 영화</h2>
+      <div class="movie-grid" id="movie-grid">
+        <!-- Movie cards injected here -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Netflix Clone — Powered by TMDB API</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
